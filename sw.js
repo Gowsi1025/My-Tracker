@@ -1,6 +1,6 @@
 // Offline support: network first, falls back to the saved copy when offline.
-const C = 'mytasks-v3';
-const SHELL = ['./', 'index.html', 'manifest.json', 'icon.svg'];
+const C = 'mytasks-v4';
+const SHELL = ['./', 'index.html', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
